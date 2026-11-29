@@ -112,7 +112,7 @@ end
 local function clamp(v, a, b) if v < a then return a elseif v > b then return b end return v end
 
 -- ── layout (panel-local units) ──────────────────────────────────────────
-local W, H = 800, 610
+local W, H = 800, 640
 local ROWS = 14                     -- list rows and category rows
 local ROW_H, ROW_Y = 28, 92         -- row height / first row
 local SIDE_W = 176                  -- category column
