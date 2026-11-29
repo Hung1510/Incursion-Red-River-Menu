@@ -1,0 +1,5 @@
+GiveMenu/recent.txt
+__pycache__/
+*.uasset
+*.uexp
+dist/
