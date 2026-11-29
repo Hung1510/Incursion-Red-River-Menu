@@ -1,0 +1,59 @@
+[size=5][b]Item Menu (GiveMenu)[/b][/size]
+A fast, mouse-friendly English item menu. Press [b]F9[/b], find an item, set any amount, click [b]GIVE[/b]. It goes straight into your stash.
+
+[size=4][b]Features[/b][/size]
+[list]
+[*][b]Drag it anywhere[/b]: grab the title bar. It remembers where you left it.
+[*][b]Any amount[/b]: type a number, or use the -10 / -1 / +1 / +10 / 1 stack / 100 buttons.
+[*][b]Type to search[/b]: no box to click, just type. [i]ak74[/i], [i]545 bp[/i] and [i]ifak[/i] all work.
+[*][b]14 categories[/b]: All, Recent, Weapons, Ammo, Magazines, Sights, Attachments, Gear, Medical, Food & Drink, Grenades & Melee, Keys & Quest, Barter, Money & Cases.
+[*][b]Recent[/b]: your last 20 items, kept between sessions.
+[*][b]Correct stacks[/b]: the game's own AddItem puts 300 rounds into one slot of 60. This menu gives one proper stack at a time.
+[*][b]No broken items[/b]: items from mods you don't have are refused.
+[*][b]Your character stays still[/b] while you type and click.
+[*][b]Console[/b]: [i]give ak74m[/i], [i]give 545 bp 300[/i], [i]give cash 500000[/i]
+[*]865 items, English names.
+[/list]
+
+[size=4][b]Controls[/b][/size]
+[list]
+[*][b]F9[/b]: open / close
+[*][b]Click[/b] a category or item. [b]Double-click[/b], [b]GIVE[/b] or [b]Enter[/b] gives it.
+[*][b]Type[/b] to search. [b]Tab[/b] or clicking the amount box lets you type an amount.
+[*][b]+ / -[/b] change the amount (Shift: by 10).
+[*][b]Up/Down[/b], [b]PgUp/PgDn[/b]: move through the list. [b]Left/Right[/b]: change category.
+[*][b]Esc[/b]: close
+[/list]
+
+[size=4][b]Requirements[/b][/size]
+[b]UE4SS experimental for UE5.6[/b]. The stable UE4SS release does not load in this game. If you already use UE4SS mods for IRR, you have it.
+
+[size=4][b]Install[/b][/size]
+[list=1]
+[*]Extract the zip into your game folder: [i]...\steamapps\common\PROJECT QUARANTINE\[/i]
+(you should end up with [i]Test_C\Binaries\Win64\ue4ss\Mods\GiveMenu\[/i])
+[*]Start the game, load into the hideout, press [b]F9[/b].
+[/list]
+[b]Turn off:[/b] delete [i]GiveMenu\enabled.txt[/i]. [b]Remove:[/b] delete the [i]GiveMenu[/i] folder.
+
+[b]Back up your saves first[/b]: [i]%LOCALAPPDATA%\Test_C\Saved\SaveGames[/i]. Items you give stay in your save after you remove the mod.
+
+[size=4][b]Settings[/b][/size]
+[i]GiveMenu\Scripts\config.lua[/i]: hotkey, font size, start position, largest amount, input capture on/off.
+
+[size=4][b]Notes[/b][/size]
+[list]
+[*]Leave room in your stash.
+[*]Weapons arrive as their default build.
+[*]Other mods that use single letter keys may still react while you type.
+[*]Source and item-list generator: [url=https://github.com/Hung1510/Incursion-Red-River-Menu]GitHub[/url]
+[/list]
+
+[size=4][b]Credits[/b][/size]
+[list]
+[*]MenuTrucchi: the idea and the widget base
+[*]s10th24b: research on AddItem and safe UE4SS patterns for this game
+[*]UE4SS team
+[/list]
+
+If you like it: [url=https://ko-fi.com/phamtrangiahung]Ko-fi[/url]

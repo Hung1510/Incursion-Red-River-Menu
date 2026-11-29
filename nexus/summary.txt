@@ -1,0 +1,1 @@
+Mouse-friendly English item menu (F9). Drag it anywhere, search by typing, pick any amount, click GIVE. 865 items in 14 categories, correct stack splitting, no broken mod items. Needs UE4SS (UE5.6 experimental).
